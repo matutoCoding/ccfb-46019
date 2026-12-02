@@ -1,0 +1,19 @@
+{
+  "name": "geo3d-borehole-modeling",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器端钻孔数据三维地质建模系统 (TypeScript + WebGL2, 克里金插值/体素化/IndexedDB)",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "core:build": "tsc -p tsconfig.core.json && node scripts/write-core-pkg.cjs",
+    "verify": "npm run core:build && node scripts/verify.cjs",
+    "test": "npm run core:build && node --test test/core.test.cjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
